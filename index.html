@@ -1,104 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Experiment 7-Navigation Men</title>
+    <title>Student Profile Card</title>
 
     <style>
         body {
             font-family: Arial;
+            margin: 20px;
         }
 
-        /* Main box */
+        /* Main container */
         .container {
-            width: 70%;
-            height: 130px;
+            width: 90%;
+            height: 170px;
             border: 1px solid black;
             margin: 30px auto;
-            padding: 5px;
+
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
         }
 
-        /* Heading */
-        .header {
-            display: block;
-            background-color: lightgray;
+        /* Student card */
+        .card {
+            width: 180px;
             text-align: center;
-            padding: 12px;
+            padding: 10px;
         }
 
-        .header span {
-            display: inline;
-            color: red;
+        /* Blue circle */
+        .circle {
+            width: 50px;
+            height: 50px;
+            background-color: #0875d1;
+            color: white;
+            border-radius: 50%;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            margin: auto;
+            font-weight: bold;
         }
 
-        /* First navigation row */
-        .menu a {
-            display: inline-block;
-            background-color: lightblue;
-            color: black;
-            text-decoration: none;
-            padding: 7px;
-            margin: 5px 2px;
+        h4 {
+            margin: 8px 0 5px;
         }
 
-        /* Second navigation row */
-        .menu2 {
-            clear: both;
+        p {
+            font-size: 12px;
+            margin: 3px;
         }
 
-        .menu2 a {
-            display: inline-block;
-            background-color: lightgreen;
-            color: black;
-            text-decoration: none;
-            padding: 7px;
-            margin: 2px;
-        }
-
-        /* Float property */
-        .menu a, .menu2 a {
-            float: left;
-        }
-
-        /* Clear property */
-        .menu2::after {
-            content: "";
-            display: block;
-            clear: both;
-        }
-
-        a:hover {
-            background-color: orange;
+        /* Outcome section */
+        hr {
+            margin-top: 30px;
         }
     </style>
 </head>
 
 <body>
 
+   
     <div class="container">
 
-        <div class="header">
-            My <span>Website</span> Navigation
+        <!-- First Student -->
+        <div class="card">
+            <div class="circle">JK</div>
+            <h4>Jeet Kumar</h4>
+            <p>B.Tech - CSE</p>
+            <p>Roll No. 21CS1007</p>
+            <p>1st Year</p>
         </div>
 
-        <div class="menu">
-            <a href="#">Home</a>
-            <a href="#">About</a>
-            <a href="#">Services</a>
-            <a href="#">Contact</a>
+        <!-- Second Student -->
+        <div class="card">
+            <div class="circle">AR</div>
+            <h4>Asha Rani</h4>
+            <p>B.Tech - IT</p>
+            <p>Roll No. 21IT1012</p>
+            <p>1st Year</p>
         </div>
 
-        <div class="menu2">
-            <a href="#">Dashboard</a>
-            <a href="#">Profile</a>
-            <a href="#">Messages</a>
-            <a href="#">Logout</a>
+        <!-- Third Student -->
+        <div class="card">
+            <div class="circle">RK</div>
+            <h4>Rohit Kumar</h4>
+            <p>B.Tech - ECE</p>
+            <p>Roll No. 21EC1009</p>
+            <p>1st Year</p>
         </div>
 
     </div>
 
+   
 </body>
 </html>
-<!--"Unnati Soni    2026B15310299"-->
-
+<!--"Unnati Soni     2026B15310299"-->
