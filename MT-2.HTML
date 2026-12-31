@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TechStore Product Details</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e8edf2;
+            padding: 20px;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            background-color: white;
+            border: 3px solid #244b80;
+            border-radius: 15px;
+            padding: 15px;
+        }
+
+        h1 {
+            background-color: #173f70;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 25px;
+        }
+
+        nav {
+            background-color: #173f70;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 25px;
+            font-weight: bold;
+        }
+
+        .product {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            padding: 25px;
+            margin-top: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+
+        .laptop {
+            width: 300px;
+            height: 180px;
+            background-color: #1760a5;
+            border: 10px solid #333;
+            border-radius: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .circle {
+            width: 100px;
+            height: 100px;
+            background-color: skyblue;
+            border-radius: 50%;
+        }
+
+        .details h2 {
+            color: #222;
+        }
+
+        .details p {
+            color: #555;
+        }
+
+        li {
+            margin: 8px;
+        }
+
+        .price {
+            color: brown;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #2879c1;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .cart {
+            background-color: orange;
+        }
+
+        @media (max-width: 600px) {
+            .product {
+                flex-direction: column;
+            }
+
+            .laptop {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>TechStore | Product Details</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Offers</a>
+        <a href="#">Support</a>
+    </nav>
+
+    <div class="product">
+
+        <div class="laptop">
+            <div class="circle"></div>
+        </div>
+
+        <div class="details">
+
+            <h2>UltraBook Pro 14</h2>
+
+            <p>Lightweight performance laptop</p>
+
+            <h3>Specifications</h3>
+
+            <ul>
+                <li>16 GB RAM</li>
+                <li>512 GB SSD</li>
+                <li>14-inch Full HD display</li>
+                <li>Long battery life</li>
+                <li>1-year manufacturer warranty</li>
+            </ul>
+
+            <span class="price">₹84,900</span>
+
+            <br><br>
+
+            <button>Buy Now</button>
+
+            <button class="cart">Add to Cart</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
