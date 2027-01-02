@@ -1,59 +1,64 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Responsive Product Grid</title>
+    <title>ShopEase Website</title>
 
     <style>
-        /* Basic styling */
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f2f2f2;
             margin: 0;
-            padding: 20px;
+            font-family: Arial, sans-serif;
         }
 
-        /* Main heading */
-        h2 {
-            text-align: center;
+        /* Navigation bar */
+        nav {
+            background-color: black;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
         }
 
-        /* Product grid */
-        .product-container {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 15px;
-            padding: 20px;
-        }
-
-        /* Product cards */
-        .product {
-            background-color: white;
-            border: 1px solid #ddd;
-            padding: 20px;
-            text-align: center;
-            border-radius: 5px;
-        }
-
-        .product h3 {
-            color: #333;
-        }
-
-        .price {
-            color: green;
+        /* Website logo */
+        .logo {
+            font-size: 22px;
             font-weight: bold;
         }
 
-        /* Tablet view */
-        @media screen and (max-width: 1024px) {
-            .product-container {
-                grid-template-columns: repeat(2, 1fr);
-            }
+        /* Menu links */
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
         }
 
-        /* Mobile view */
+        /* Buttons */
+        .buttons a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+        /* Welcome section */
+        .content {
+            padding: 10px;
+        }
+
+        /* Mobile responsive design */
         @media screen and (max-width: 600px) {
-            .product-container {
-                grid-template-columns: 1fr;
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .menu {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .buttons {
+                margin-bottom: 5px;
             }
         }
 
@@ -62,33 +67,38 @@
 
 <body>
 
-    <h2>Responsive Product Grid</h2>
+    <!-- Navigation Bar -->
+    <nav>
 
-    <div class="product-container">
-
-        <div class="product">
-            <h3>Product 1</h3>
-            <p>High quality basic cotton t-shirt.</p>
-            <p class="price">₹499</p>
+        <div class="logo">
+            ShopEase
         </div>
 
-        <div class="product">
-            <h3>Product 2</h3>
-            <p>Durable and stylish denim jeans.</p>
-            <p class="price">₹799</p>
+        <!-- Menu items -->
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
         </div>
 
-        <div class="product">
-            <h3>Product 3</h3>
-            <p>Lightweight and comfortable shoes.</p>
-            <p class="price">₹1,299</p>
+        <!-- Cart and Login -->
+        <div class="buttons">
+            <a href="#">Cart (0)</a>
+            <a href="#">Login</a>
         </div>
 
-        <div class="product">
-            <h3>Product 4</h3>
-            <p>Trendy design with premium quality.</p>
-            <p class="price">₹999</p>
-        </div>
+    </nav>
+
+    <!-- Welcome section -->
+    <div class="content">
+
+        <h2>Welcome to ShopEase!</h2>
+
+        <p>
+            Your one-stop destination for all shopping needs.
+        </p>
 
     </div>
 
