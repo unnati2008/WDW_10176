@@ -1,101 +1,97 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Student Profile Card</title>
+    <title>Responsive Product Grid</title>
 
     <style>
+        /* Basic styling */
         body {
-            font-family: Arial;
-            margin: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
         }
 
-        /* Main container */
-        .container {
-            width: 90%;
-            height: 170px;
-            border: 1px solid black;
-            margin: 30px auto;
-
-            display: flex;
-            flex-direction: row;
-            justify-content: space-around;
-            align-items: center;
-        }
-
-        /* Student card */
-        .card {
-            width: 180px;
+        /* Main heading */
+        h2 {
             text-align: center;
-            padding: 10px;
         }
 
-        /* Blue circle */
-        .circle {
-            width: 50px;
-            height: 50px;
-            background-color: #0875d1;
-            color: white;
-            border-radius: 50%;
+        /* Product grid */
+        .product-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            padding: 20px;
+        }
 
-            display: flex;
-            justify-content: center;
-            align-items: center;
+        /* Product cards */
+        .product {
+            background-color: white;
+            border: 1px solid #ddd;
+            padding: 20px;
+            text-align: center;
+            border-radius: 5px;
+        }
 
-            margin: auto;
+        .product h3 {
+            color: #333;
+        }
+
+        .price {
+            color: green;
             font-weight: bold;
         }
 
-        h4 {
-            margin: 8px 0 5px;
+        /* Tablet view */
+        @media screen and (max-width: 1024px) {
+            .product-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
         }
 
-        p {
-            font-size: 12px;
-            margin: 3px;
+        /* Mobile view */
+        @media screen and (max-width: 600px) {
+            .product-container {
+                grid-template-columns: 1fr;
+            }
         }
 
-        /* Outcome section */
-        hr {
-            margin-top: 30px;
-        }
     </style>
 </head>
 
 <body>
 
-   
-    <div class="container">
+    <h2>Responsive Product Grid</h2>
 
-        <!-- First Student -->
-        <div class="card">
-            <div class="circle">JK</div>
-            <h4>Jeet Kumar</h4>
-            <p>B.Tech - CSE</p>
-            <p>Roll No. 21CS1007</p>
-            <p>1st Year</p>
+    <div class="product-container">
+
+        <div class="product">
+            <h3>Product 1</h3>
+            <p>High quality basic cotton t-shirt.</p>
+            <p class="price">₹499</p>
         </div>
 
-        <!-- Second Student -->
-        <div class="card">
-            <div class="circle">AR</div>
-            <h4>Asha Rani</h4>
-            <p>B.Tech - IT</p>
-            <p>Roll No. 21IT1012</p>
-            <p>1st Year</p>
+        <div class="product">
+            <h3>Product 2</h3>
+            <p>Durable and stylish denim jeans.</p>
+            <p class="price">₹799</p>
         </div>
 
-        <!-- Third Student -->
-        <div class="card">
-            <div class="circle">RK</div>
-            <h4>Rohit Kumar</h4>
-            <p>B.Tech - ECE</p>
-            <p>Roll No. 21EC1009</p>
-            <p>1st Year</p>
+        <div class="product">
+            <h3>Product 3</h3>
+            <p>Lightweight and comfortable shoes.</p>
+            <p class="price">₹1,299</p>
+        </div>
+
+        <div class="product">
+            <h3>Product 4</h3>
+            <p>Trendy design with premium quality.</p>
+            <p class="price">₹999</p>
         </div>
 
     </div>
 
-   
 </body>
 </html>
-<!--"Unnati Soni     2026B15310299"-->
+<!--Unnati Soni 2026B15310299-->
